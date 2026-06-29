@@ -1,0 +1,15 @@
+{
+  "name": "x-following-tracker",
+  "version": "1.0.0",
+  "description": "Telegram bot that tracks new X/Twitter follows for selected accounts.",
+  "main": "src/index.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "jest",
+    "debug:socialdata": "node scripts/debugSocialData.js"
+  },
+  "devDependencies": {
+    "jest": "^30.0.0"
+  }
+}
