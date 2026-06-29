@@ -3,3 +3,5 @@ node_modules/
 tracker.db
 *.log
 data/manual_following/
+.evm
+.claude/
