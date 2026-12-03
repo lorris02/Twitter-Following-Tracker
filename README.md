@@ -1,6 +1,6 @@
 # X Following Tracker
 
-Telegram bot that tracks when selected X/Twitter users follow new accounts and reports those new follows in Telegram.
+When big accounts start following a new project, it usually means something. This bot watches the X accounts you pick and pings you on Telegram the moment they follow someone new. If several of them follow the same account, you get a HOT alert.
 
 ## Features
 
@@ -135,3 +135,11 @@ SocialData charges per returned followed user. If one tracked account follows 2,
 - `POLL_INTERVAL_MINUTES` defaults to `120`
 - `MAX_PAGES_PER_USER` limits provider cost and scan depth
 - User IDs are stored as strings so very large X IDs remain safe
+
+## License
+
+MIT, see [LICENSE](LICENSE).
+
+---
+
+[GitHub](https://github.com/lorris02) • [Portfolio](https://jonathanilori.com/) • [Email](mailto:ilorijonathan947@gmail.com)
